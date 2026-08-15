@@ -22,10 +22,10 @@ To **stop** the server, type `stop` in the Terminal window and press Enter.
 
 | Player | Edition | How to Connect |
 |--------|---------|----------------|
-| **You** | ☕ Java | Multiplayer → Add Server → `192.168.1.135:25565` |
-| **Your son** | 🎮 Bedrock | Play → Servers → Add Server → Address: `192.168.1.135` Port: `19132` |
+| **You** | ☕ Java | Multiplayer → Add Server → `10.0.0.100:25565` |
+| **Your son** | 🎮 Bedrock | Play → Servers → Add Server → Address: `10.0.0.100` Port: `19132` |
 
-> ✅ The IP `192.168.1.135` is set as a **static IP** on this Mac, so it won't change.
+> ✅ The IP `10.0.0.100` is set as a **static IP** on this Mac, so it won't change.
 
 ---
 
@@ -143,4 +143,4 @@ MinecraftServer/
 | Bedrock Port | 19132 (UDP) |
 | Auth Type | Floodgate (Bedrock doesn't need Java account) |
 | RAM Allocated | 2GB (-Xmx2G) |
-| Local IP | 192.168.1.157 (may change) |
+| Local IP | 10.0.0.100 (may change) |
