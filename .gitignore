@@ -1,0 +1,29 @@
+# Server binaries (download fresh)
+paper.jar
+*.jar
+
+# World data (generated on first run)
+world/
+world_nether/
+world_the_end/
+
+# Runtime files
+logs/
+cache/
+versions/
+libraries/
+
+# Player data
+usercache.json
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+
+# Plugin runtime data
+plugins/Geyser-Spigot/locales/
+plugins/spark/
+plugins/floodgate/key.pem
+
+# macOS
+.DS_Store
